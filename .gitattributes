@@ -1,0 +1,3 @@
+# Ensure Linux line endings (LF) for shell scripts and C source files
+*.sh text eol=lf
+*.c  text eol=lf
